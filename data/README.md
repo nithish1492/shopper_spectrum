@@ -1,0 +1,1 @@
+Place your transaction dataset here (CSV or XLSX). The required columns are documented in the project README. The application also supports uploading the dataset directly from the dashboard sidebar. No original transaction dataset was included with the supplied project description.
